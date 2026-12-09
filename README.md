@@ -50,6 +50,7 @@ I'm **Rokon Uz Zaman**, a passionate Web Developer and tech enthusiast. Currentl
 | 🧹 **Cleaning Booking Calculator** | [View Site ↗️](https://cleaniqfoxcities.com/) | [GitHub Code 💻](https://github.com/rokonlineofficial/clean-iq-foxci) | [Download Plugin 📥](https://github.com/rokonlineofficial/clean-iq-foxci/releases/download/v1.2.0/clean-iq-foxci.zip) |
 | 🧼 **MAID IT Booking Calculator** | [View Site ↗️](https://maidit.net/) | [GitHub Code 💻](https://github.com/rokonlineofficial/maidit-cleaning-booking-calculator) | [Download Plugin 📥](https://github.com/rokonlineofficial/maidit-cleaning-booking-calculator/releases/download/v2.8.0/maidit-cleaning-booking-calculator.zip) |
 | 💾 **Rok SSB Backup & Restore** | [Live Demo ↗️](https://rokonline.com/) | [GitHub Code 💻](https://github.com/rokonlineofficial/rok-ssb-backup) | [Download Plugin 📥](https://github.com/rokonlineofficial/rok-ssb-backup/releases/download/v1.1.0/rok-ssb-backup.zip) |
+| 📧 **Rok Mailer** | [Live Demo ↗️](https://rokonline.com/) | [GitHub Code 💻](https://github.com/rokonlineofficial/rok-mailer) | [Download Plugin 📥](https://github.com/rokonlineofficial/rok-mailer/releases/download/v2.0.0/rok-mailer.zip) |
 
 ---
 
